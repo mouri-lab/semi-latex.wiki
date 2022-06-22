@@ -1,1 +1,1 @@
-![latex](https://user-images.githubusercontent.com/71243805/175035945-0b5701c0-b7cf-4804-b47a-a0acbff3f340.gif)
+![latex-3](https://user-images.githubusercontent.com/71243805/175042297-332b6102-68e2-4fdb-a88a-887ecb6ba3e2.gif)
